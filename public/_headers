@@ -1,0 +1,7 @@
+# Apple requires the AASA to be served as JSON with no redirect.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+# Invite pages must never be cached with stale tokens or indexed.
+/invite/*
+  X-Robots-Tag: noindex

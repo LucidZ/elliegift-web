@@ -1,0 +1,4 @@
+# Serve the single static invite page for every token path.
+# 200 = rewrite (not redirect): the URL keeps the token for the
+# client script, and crawlers get a real 200 with generic OG tags.
+/invite/* /invite/ 200
