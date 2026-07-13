@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["TEAMID.com.javilabs.elliegift"],
+        "appIDs": ["K98K6J3CRW.com.javilabs.elliegift"],
         "components": [{ "/": "/invite/*" }]
       }
     ]
